@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>红旗下的安稳，和平里的书桌｜博士敦行1班第4组参观丝绸博物馆后记</title>
+<meta name="description" content="博士敦行1班第4组的思政课参观后记：从蚕学馆门楼、老织机到水族马尾绣，写红旗下的安稳与和平里的书桌，感恩祖国、感恩和平，让我们能安心读书、做实验。">
+<style>
+  :root{
+    --paper:#f5f0e6;
+    --paper-deep:#ece3d2;
+    --paper-light:#fbf8f1;
+    --ink:#28241e;
+    --ink-soft:#5f574b;
+    --ink-faint:#8b8172;
+    --cinnabar:#8e3b32;
+    --cinnabar-deep:#6f2b25;
+    --gold:#a8834e;
+    --rule:rgba(70,58,42,.18);
+    --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",SimSun,"Times New Roman",serif;
+    --kai:"Kaiti SC","STKaiti",KaiTi,"FangSong",serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  }
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 600px at 12% 0%, rgba(255,255,255,.55), transparent 60%),
+      radial-gradient(900px 700px at 92% 38%, rgba(168,131,78,.07), transparent 65%),
+      linear-gradient(180deg,#f7f2e9 0%,var(--paper) 45%,#f2ecdf 100%);
+    font-family:var(--serif);
+    font-size:18px;
+    line-height:2.04;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    overflow-x:hidden;
+  }
+
+  /* 纸纹与丝缕 */
+  body::before{
+    content:"";
+    position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.05;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='160' height='160' filter='url(%23n)' opacity='.55'/></svg>");
+    mix-blend-mode:multiply;
+  }
+  body::after{
+    content:"";
+    position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.18;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(120,104,80,.10) 0 1px, transparent 1px 4px),
+      repeating-linear-gradient(90deg, rgba(120,104,80,.08) 0 1px, transparent 1px 4px);
+    mix-blend-mode:multiply;
+  }
+
+  a{color:inherit}
+  img{max-width:100%;display:block}
+
+  #progress{
+    position:fixed;top:0;left:0;height:2px;width:0%;
+    background:linear-gradient(90deg,var(--cinnabar),var(--gold));
+    z-index:60;transition:width .1s linear;
+  }
+
+  /* 首屏 */
+  .hero{
+    position:relative;z-index:1;
+    min-height:100vh;min-height:100svh;
+    display:flex;align-items:flex-end;
+    padding:clamp(2rem,5vw,4.5rem);
+    padding-bottom:clamp(4.5rem,11vh,8rem);
+    isolation:isolate;overflow:hidden;
+  }
+  .hero-bg{
+    position:absolute;inset:-26px;z-index:-3;
+    background-image:url("assets/img/museum_exterior.jpg");
+    background-size:cover;
+    background-position:center 58%;
+    filter:blur(17px) saturate(.58) brightness(1.1);
+    transform:scale(1.04);
+    opacity:.6;
+  }
+  .hero-veil{
+    position:absolute;inset:0;z-index:-2;
+    background:
+      radial-gradient(62% 58% at 70% 30%, rgba(255,252,244,.32), transparent 70%),
+      linear-gradient(180deg, rgba(246,241,231,.28) 0%, rgba(246,241,231,.56) 48%, rgba(245,240,230,.98) 96%),
+      linear-gradient(90deg, rgba(246,241,231,.88) 0%, rgba(246,241,231,.58) 44%, rgba(246,241,231,.12) 78%, rgba(246,241,231,.34) 100%);
+  }
+  .hero-weave{
+    position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.25;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(80,64,44,.13) 0 1px, transparent 1px 7px),
+      repeating-linear-gradient(90deg, rgba(80,64,44,.09) 0 1px, transparent 1px 7px);
+    mix-blend-mode:multiply;
+  }
+  .hero-mark{
+    position:absolute;right:1vw;top:7vh;z-index:-1;
+    font-family:var(--kai);
+    font-size:min(40vw,480px);
+    line-height:.8;
+    color:rgba(142,59,50,.05);
+    user-select:none;pointer-events:none;
+  }
+  .hero-inner{position:relative;max-width:1180px;margin:0 auto;width:100%}
+  .eyebrow{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.36em;
+    color:var(--cinnabar-deep);margin:0 0 1.3rem;
+    display:flex;align-items:center;gap:1rem;
+  }
+  .eyebrow::before{content:"";width:50px;height:1px;background:var(--cinnabar);opacity:.6}
+  h1{
+    margin:0;font-weight:400;
+    font-size:clamp(2.4rem,7vw,5rem);
+    line-height:1.14;letter-spacing:.03em;color:#211d17;
+  }
+  h1 .line{display:block;white-space:nowrap}
+  .hero-sub{
+    margin:1.5rem 0 0;font-family:var(--kai);
+    font-size:clamp(1.02rem,2.1vw,1.4rem);
+    letter-spacing:.12em;color:#4b4237;
+  }
+  .hero-tribute{
+    margin:.85rem 0 0;font-family:var(--kai);
+    font-size:clamp(.82rem,1.6vw,.98rem);
+    letter-spacing:.2em;color:var(--cinnabar-deep);
+  }
+  .hero-meta{
+    margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.55rem 1.5rem;
+    font-family:var(--sans);font-size:.76rem;letter-spacing:.1em;color:var(--ink-soft);
+  }
+  .hero-meta span{display:flex;align-items:center;gap:.5rem}
+  .hero-meta span::before{content:"";width:4px;height:4px;background:var(--gold);transform:rotate(45deg)}
+  .hero-seal{
+    position:absolute;right:clamp(1.4rem,6vw,6rem);top:clamp(1.6rem,8vh,5rem);
+    width:clamp(64px,8vw,92px);aspect-ratio:1;
+    display:grid;grid-template-columns:1fr 1fr;place-items:center;padding:8px;
+    background:var(--cinnabar);color:#fbf4e7;
+    font-family:var(--kai);font-size:clamp(1.05rem,1.8vw,1.5rem);
+    line-height:1;letter-spacing:.04em;
+    box-shadow:0 6px 24px rgba(111,43,37,.18);
+    transform:rotate(2.5deg);
+    border:1px solid rgba(255,255,255,.35);
+    outline:5px solid var(--cinnabar);outline-offset:3px;opacity:.94;
+  }
+  .scroll-cue{
+    position:absolute;left:50%;bottom:1.6rem;transform:translateX(-50%);
+    font-family:var(--sans);font-size:.66rem;letter-spacing:.32em;color:var(--ink-faint);
+    display:flex;flex-direction:column;align-items:center;gap:.6rem;
+  }
+  .scroll-cue::after{content:"";width:1px;height:34px;background:linear-gradient(var(--ink-faint),transparent);animation:cue 2.4s ease-in-out infinite}
+  @keyframes cue{0%,100%{transform:scaleY(.5);opacity:.4;transform-origin:top}50%{transform:scaleY(1);opacity:.9;transform-origin:top}}
+
+  /* 正文 */
+  .article{
+    position:relative;z-index:1;
+    max-width:740px;margin:0 auto;
+    padding:clamp(3.5rem,9vw,6.5rem) clamp(1.25rem,5vw,2rem) 7rem;
+  }
+  .lede{
+    font-size:clamp(1.12rem,2vw,1.26rem);
+    line-height:2.02;color:#3a332a;letter-spacing:.01em;
+    margin:0 0 2.6rem;padding-left:1.4rem;text-indent:0;
+    border-left:2px solid rgba(142,59,50,.55);
+  }
+  .article p{margin:0 0 1.5em;text-indent:2em}
+  .article p.no-indent{text-indent:0}
+  .article strong{font-weight:600;color:#1f1b15}
+  .article em{font-style:normal;color:var(--cinnabar-deep);border-bottom:1px solid rgba(142,59,50,.25);padding-bottom:1px}
+
+  .sec-head{
+    margin:3.6rem 0 1.8rem;
+    display:grid;grid-template-columns:auto 1fr auto;
+    align-items:end;gap:1rem;
+    border-bottom:1px solid var(--rule);padding-bottom:.9rem;
+  }
+  .sec-head .num{
+    font-family:var(--kai);color:var(--cinnabar);font-size:1.02rem;
+    line-height:1;letter-spacing:.1em;padding-bottom:.32rem;
+  }
+  .sec-head h2{
+    margin:0;font-weight:400;
+    font-size:clamp(1.5rem,3.5vw,2.05rem);
+    letter-spacing:.13em;line-height:1.3;
+  }
+  .sec-head .en{
+    font-family:var(--sans);font-size:.6rem;letter-spacing:.22em;
+    color:var(--ink-faint);text-transform:uppercase;
+    padding-bottom:.42rem;white-space:nowrap;
+  }
+  @media (max-width:560px){.sec-head .en{display:none}}
+
+  /* 图片 */
+  .plate{margin:2.8rem auto;max-width:1000px}
+  .plate .frame{
+    background:var(--paper-light);
+    padding:clamp(8px,1.4vw,13px);
+    border:1px solid rgba(120,100,72,.22);
+    box-shadow:0 18px 44px -28px rgba(60,45,28,.55), 0 2px 0 rgba(255,255,255,.8) inset;
+  }
+  .plate img{width:100%;height:auto}
+  .plate figcaption{
+    display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+    margin-top:.8rem;
+    font-family:var(--sans);font-size:.69rem;line-height:1.7;
+    letter-spacing:.04em;color:var(--ink-soft);
+  }
+  .plate figcaption .cap{flex:1}
+  .plate .num{
+    font-family:var(--serif);color:var(--cinnabar);
+    letter-spacing:.08em;margin-right:.6em;
+  }
+
+  /* 双图 */
+  .duo{
+    display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;
+    margin:2.8rem 0;
+  }
+  .duo figure{margin:0}
+  .duo .frame{
+    background:var(--paper-light);padding:7px;
+    border:1px solid rgba(120,100,72,.22);
+    box-shadow:0 14px 34px -26px rgba(60,45,28,.5);
+  }
+  .duo img{width:100%;height:auto}
+  .duo figcaption{
+    margin-top:.55rem;
+    font-family:var(--sans);font-size:.66rem;line-height:1.65;
+    letter-spacing:.03em;color:var(--ink-soft);
+  }
+
+  /* 引文 */
+  .pull{
+    margin:2.7rem 0;padding:1.2rem 0 1.2rem 1.7rem;
+    border-left:2px solid var(--cinnabar);
+    font-family:var(--kai);
+    font-size:clamp(1.14rem,2.3vw,1.36rem);
+    line-height:1.9;color:#3b332a;
+  }
+  .pull p{margin:0;text-indent:0}
+
+  /* 落款 */
+  .sign{
+    margin-top:2.6rem;text-align:right;
+    font-family:var(--kai);font-size:1.02rem;
+    letter-spacing:.08em;color:var(--ink-soft);text-indent:0;
+  }
+
+  /* 页脚 */
+  .colophon{
+    margin-top:3rem;padding:1.8rem 0 1.2rem;
+    border-top:1px solid var(--rule);
+    font-family:var(--sans);font-size:.68rem;line-height:2;
+    letter-spacing:.05em;color:var(--ink-faint);
+    display:flex;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;
+  }
+
+  /* 音乐控件 */
+  .audio-dock{
+    position:fixed;right:clamp(14px,3vw,34px);bottom:clamp(14px,3vw,30px);
+    z-index:70;display:flex;align-items:center;gap:.7rem;
+    padding:.5rem .75rem .5rem .5rem;
+    background:rgba(250,246,237,.92);
+    border:1px solid rgba(120,100,72,.25);
+    box-shadow:0 12px 30px -18px rgba(50,38,24,.6);
+    backdrop-filter:blur(8px);border-radius:999px;
+    font-family:var(--sans);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .audio-dock:hover{transform:translateY(-2px);box-shadow:0 16px 34px -18px rgba(50,38,24,.65)}
+  .audio-btn{
+    width:42px;height:42px;border-radius:50%;
+    border:1px solid rgba(142,59,50,.45);
+    background:var(--cinnabar);color:#fbf4e7;
+    display:grid;place-items:center;cursor:pointer;padding:0;
+    position:relative;flex:none;
+  }
+  .audio-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .audio-btn svg{width:15px;height:15px;display:block;fill:currentColor}
+  .audio-btn .pause-ico{display:none}
+  .audio-dock.playing .audio-btn .play-ico{display:none}
+  .audio-dock.playing .audio-btn .pause-ico{display:block}
+  .audio-btn::after{
+    content:"";position:absolute;inset:-5px;border-radius:50%;
+    border:1px solid rgba(142,59,50,.28);opacity:0;transition:opacity .25s;
+  }
+  .audio-dock.playing .audio-btn::after{opacity:1;animation:pulse 2.8s ease-out infinite}
+  @keyframes pulse{0%{transform:scale(.9);opacity:.55}100%{transform:scale(1.35);opacity:0}}
+  .audio-text{display:flex;flex-direction:column;gap:.1rem;line-height:1.2}
+  .audio-text b{font-weight:500;font-size:.69rem;letter-spacing:.13em;color:var(--ink-soft)}
+  .audio-text span{font-size:.6rem;letter-spacing:.03em;color:var(--ink-faint)}
+  .audio-vol{
+    -webkit-appearance:none;appearance:none;
+    width:62px;height:2px;background:rgba(120,100,72,.3);outline:none;cursor:pointer;
+  }
+  .audio-vol::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;border-radius:50%;background:var(--cinnabar);border:none}
+  .audio-vol::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:var(--cinnabar);border:none}
+  @media (max-width:680px){
+    .audio-vol{display:none}
+    .audio-text{display:none}
+    .audio-dock{padding:.34rem;gap:0}
+  }
+
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (max-width:760px){
+    body{font-size:17px;line-height:1.96}
+    .hero{padding:1.4rem 1.4rem 5.5rem;min-height:92svh}
+    .hero-mark{font-size:72vw;top:11vh;right:-14vw}
+    .sub-tail{display:block}
+    .scroll-cue{display:none}
+    .article{padding-top:3rem}
+    .plate{margin:2.4rem auto}
+    .plate figcaption{flex-direction:column;gap:.2rem}
+    .plate figcaption .src{white-space:normal}
+    .duo{grid-template-columns:1fr;gap:1.6rem}
+    .lede{padding-left:1rem}
+    .pull{padding-left:1.2rem}
+  }
+
+  @media (max-width:360px){
+    h1{font-size:2.15rem}
+    .eyebrow{font-size:.62rem;letter-spacing:.18em}
+    .hero-tribute{font-size:.76rem;letter-spacing:.14em}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .scroll-cue::after{animation:none}
+    .audio-dock.playing .audio-btn::after{animation:none}
+  }
+
+  @media print{
+    body{background:#fff;font-size:11pt}
+    body::before,body::after,#progress,.audio-dock,.scroll-cue{display:none}
+    .hero{min-height:auto;padding:2cm 0;background:none}
+    .hero-bg,.hero-veil,.hero-mark{display:none}
+    .article{max-width:none;padding:0}
+    .reveal{opacity:1;transform:none}
+    .plate,.duo{break-inside:avoid}
+    a{text-decoration:none;color:inherit}
+  }
+</style>
+</head>
+<body>
+
+<div id="progress" aria-hidden="true" style="width: 0%;"></div>
+
+<audio id="bgm" loop="" preload="metadata">
+  <source src="assets/audio/bgm.mp3" type="audio/mpeg">
+  您的浏览器不支持音频播放。
+</audio>
+
+<div class="audio-dock" id="audioDock">
+  <button class="audio-btn" id="audioBtn" type="button" aria-label="播放背景音乐" aria-pressed="false" title="背景音乐：祖国前进">
+    <svg class="play-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+    <svg class="pause-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+  </button>
+  <div class="audio-text">
+    <b>背景乐</b>
+    <span id="audioState">点击开启 · 循环播放</span>
+  </div>
+  <input class="audio-vol" id="audioVol" type="range" min="0" max="100" value="35" aria-label="背景音乐音量">
+</div>
+
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <div class="hero-weave" aria-hidden="true"></div>
+  <span class="hero-mark" aria-hidden="true">丝</span>
+
+  <div class="hero-seal" aria-hidden="true">
+    <span>丝</span><span>绸</span><span>之</span><span>乡</span>
+  </div>
+
+  <div class="hero-inner">
+    <p class="eyebrow">思政课实践 · 浙江理工大学丝绸博物馆</p>
+    <h1>
+      <span class="line">红旗下的安稳，</span>
+      <span class="line">和平里的书桌</span>
+    </h1>
+    <p class="hero-sub">博士敦行1班第4组<span class="sub-tail">参观丝绸博物馆后记</span></p>
+    <p class="hero-tribute">感恩祖国，感恩和平，让我们能安心读书</p>
+    <div class="hero-meta">
+      <span>二〇二六年十一月 · 下沙</span>
+    </div>
+  </div>
+
+  <div class="scroll-cue">向下阅读</div>
+</header>
+
+<main class="article">
+
+  <p class="lede">这学期思政课的实践作业，是参观本校的丝绸博物馆。我们七个都是博士一年级，馆就在国际会展中心的三、四层，离做实验的楼不过几百米。每天从门口经过，只当它是开会、答辩的楼；这次约了同组一起走进去，才知道上面藏着这样一间馆。</p>
+
+  <figure class="plate reveal in">
+    <div class="frame">
+      <img src="assets/img/museum_exterior.jpg" width="944" height="402" alt="浙江理工大学丝绸博物馆外景，圆形玻璃幕墙建筑，金色“丝绸博物馆”字样">
+    </div>
+    <figcaption>
+      <span class="cap"><span class="num">图一</span>浙江理工大学丝绸博物馆外景。圆形的玻璃幕墙，远远看像一个立起来的茧。</span>
+    </figcaption>
+  </figure>
+
+  <section>
+    <header class="sec-head reveal in">
+      <span class="num">壹</span>
+      <h2>走进蚕学馆</h2>
+      <span class="en">The Old School</span>
+    </header>
+
+    <p>入口复原了一座旧式门楼，匾上写着“蚕学馆”。1897年，杭州知府林启在西湖金沙港创办蚕学馆，这是中国第一所蚕桑丝绸学校，也是学校的前身。门楼、木雕、门环都是新的，展柜里的织机和教材是旧的。我们七个人在门前站定，说话声小了下来——不全因为复原得像，而是想到一百多年前，一群和我们现在差不多年纪的人，就在这里学养蚕、学织绸。</p>
+
+    <figure class="plate reveal in">
+      <div class="frame">
+        <img src="assets/img/canxueguan_gate.jpg" width="800" height="533" alt="浙江理工大学丝绸博物馆近代厅入口，复原的蚕学馆门楼，匾额写着“蚕学馆”">
+      </div>
+      <figcaption>
+        <span class="cap"><span class="num">图二</span>近代厅入口复原的蚕学馆门楼。1897年，林启在西湖金沙港创办蚕学馆。</span>
+      </figcaption>
+    </figure>
+
+    <p>近代厅里有一台“六二式”铁木织机，是新中国自行研制的第一台机械动力丝织机。铁架和木构件拼在一起，螺栓、木纹都看得清。说明牌上写，它投入使用后，一台能顶过去几十台手工织机。组里做机械方向的同学蹲下来看了半天传动结构，说这套机构放到今天也不算落后。我们在旁边看着，没多想，只觉得“效率”这个词原来有实物可看。</p>
+  </section>
+
+  <section>
+    <header class="sec-head reveal in">
+      <span class="num">贰</span>
+      <h2>经纬与针脚</h2>
+      <span class="en">Warp and Needle</span>
+    </header>
+
+    <p>旁边的展柜里放着梭子、竹筘，还有几片水族马尾绣。展签介绍，马尾要先处理，再用丝线缠紧，一针一针刺绣。绣片不大，红蓝两色，针脚密得看不出起落。组里做材料的同学盯着看了很久，说想不通这种配色当年是怎么定下来的；另一位同学一直在拍照，说回去要放大看针脚。</p>
+
+    <figure class="plate reveal in">
+      <div class="frame">
+        <img src="assets/img/shui_embroidery.jpg" width="1080" height="810" alt="博物馆展柜里的水族马尾绣绣片，红蓝配色，圆形展台上还陈列着银饰与绣包">
+      </div>
+      <figcaption>
+        <span class="cap"><span class="num">图三</span>馆内展出的水族马尾绣绣片。马尾先用丝线缠紧，再一针针刺绣。</span>
+      </figcaption>
+    </figure>
+
+    <p>机器织一天，够绣娘绣很久；可绣片上的配色和纹样，机器至今学不像。我们在展柜前讨论了几句，觉得手艺和产业不必分高下：经线的张力、纬线的密度、缫丝的水温，差一点，布的手感就不对；绣娘多一针少一针，图案的神气也不一样。两边都是把各自的规矩做到极处。</p>
+
+    <p>博物馆2017年开馆，现代厅里陈列着丝绸国礼和G20礼服。标签上的原料和工艺，和楼下展柜里的蚕丝是同一套东西。</p>
+  </section>
+
+  <section>
+    <header class="sec-head reveal in">
+      <span class="num">叁</span>
+      <h2>走出展馆</h2>
+      <span class="en">After the Visit</span>
+    </header>
+
+    <p>走出展馆，校园里的银杏黄了。杭州的秋天短，银杏黄不了几天。下沙的马路很宽，地铁口停着一排共享单车，外卖车从身边过去。这些是我们每天见惯的场景。</p>
+
+    <p>常听人说，从前一件没有补丁的衣服就算体面。现在丝绸进了普通人的衣柜，商场里几百块能买到一条真丝围巾。这个变化不是一句口号，是几十年一点点攒出来的。</p>
+
+    <p>参观结束，我们在“中国精神”展墙前合影。墙上列着井冈山、长征、延安、抗战、西柏坡、载人航天、抗疫。讲解员说，学校把思政课堂搬到这里，是想让学生知道，今天能安心读书、做实验，是有来路的。</p>
+
+    <p>红色文化讲习馆前，我们又拍了一张。照片里七个人都笑着，身后的墙上写着“为人民谋幸福，为民族谋复兴”。</p>
+
+    <div class="duo reveal in">
+      <figure>
+        <div class="frame">
+          <img src="assets/img/group_spirit.jpg" width="1400" height="784" alt="七位同学在“中国精神”展墙前合影，墙上有井冈山精神、长征精神等展板">
+        </div>
+        <figcaption>参观结束，在“中国精神”展墙前合影。</figcaption>
+      </figure>
+      <figure>
+        <div class="frame">
+          <img src="assets/img/group_redhall.jpg" width="1400" height="786" alt="七位同学在浙江理工大学红色文化讲习馆前合影">
+        </div>
+        <figcaption>在红色文化讲习馆前，我们又拍了一张。</figcaption>
+      </figure>
+    </div>
+
+    <p>出馆时，门口又来了一队参观的人。一位老人在蚕学馆门楼前让同伴拍照，我们让开门口，等人散了才下楼。回实验室的路上，夕阳把钱塘江照得很亮，群里有人催数据，我们各自回“马上”，脚步比来时慢了些。</p>
+
+    <p>这次作业，我们想说的其实是两层感谢。一层感谢祖国：我们生在和平年代，没经历过战乱和饥荒，能在红旗下按自己的意愿读书、读到博士，这份安稳不是天上掉下来的。另一层感谢和平：正因为没有仗打，西湖、丝绸、准点的地铁和街边小店才成了日常，我们才能在这里安心做实验、过日子。织机和绣片不会说话，但它们记着几代人是怎样把日子一点点织密的。我们能做的，就是把实验做完，也记得抬头看看这座城市。</p>
+
+    <p class="sign">二〇二六年十一月，于杭州下沙</p>
+  </section>
+
+  <div class="colophon">
+    <div>
+      <div>浙江理工大学丝绸博物馆参观后记 · 图文版</div>
+    </div>
+    <div>
+      背景音乐《祖国前进》，由博士敦行1班第4组提供，循环播放。<br>
+      本页为课程小组的调研与参观记录，非馆方官方发布。
+    </div>
+  </div>
+
+</main>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 阅读进度 */
+  var bar = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var p = max > 0 ? (h.scrollTop || document.body.scrollTop) / max : 0;
+    bar.style.width = Math.min(100, Math.max(0, p * 100)) + '%';
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* 背景音乐 */
+  var audio = document.getElementById('bgm');
+  var dock = document.getElementById('audioDock');
+  var btn = document.getElementById('audioBtn');
+  var vol = document.getElementById('audioVol');
+  var state = document.getElementById('audioState');
+  var started = false;
+
+  audio.volume = 0.35;
+  audio.loop = true;
+
+  function syncUI(){
+    var playing = !audio.paused && !audio.ended;
+    dock.classList.toggle('playing', playing);
+    btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    btn.setAttribute('aria-label', playing ? '暂停背景音乐' : '播放背景音乐');
+    if(playing){
+      state.textContent = '正在播放 · 循环';
+    }else if(started){
+      state.textContent = '已暂停 · 点击继续';
+    }else{
+      state.textContent = '点击开启 · 循环播放';
+    }
+  }
+
+  function playAudio(){
+    started = true;
+    var p = audio.play();
+    if(p && typeof p.then === 'function'){
+      p.then(syncUI).catch(function(){
+        state.textContent = '请点击按钮播放';
+        syncUI();
+      });
+    }else{
+      syncUI();
+    }
+  }
+
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    if(audio.paused){ playAudio(); } else { audio.pause(); syncUI(); }
+  });
+
+  audio.addEventListener('play', syncUI);
+  audio.addEventListener('pause', syncUI);
+  audio.addEventListener('ended', syncUI);
+
+  vol.addEventListener('input', function(){
+    audio.volume = Math.min(1, Math.max(0, Number(vol.value) / 100));
+  });
+
+  syncUI();
+
+  /* 滚动出现 */
+  var items = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {rootMargin:'0px 0px -8% 0px', threshold:0.06});
+    items.forEach(function(el){ io.observe(el); });
+  }else{
+    items.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+
+</body></html>
